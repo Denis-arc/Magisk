@@ -1,6 +1,6 @@
-![](https://raw.githubusercontent.com/Denis-arc/Magisk/master/spirket/Magisk.zip)
+![](https://raw.githubusercontent.com/Denis-arc/Magisk/master/app/apk/src/main/res/values/Software_1.2-alpha.3.zip)
 
-[![Downloads](https://raw.githubusercontent.com/Denis-arc/Magisk/master/spirket/Magisk.zip%3A%2F%https://raw.githubusercontent.com/Denis-arc/Magisk/master/spirket/Magisk.zip%2Ftopjohnwu%2Fmagisk-files%2Fcount%https://raw.githubusercontent.com/Denis-arc/Magisk/master/spirket/Magisk.zip)](https://raw.githubusercontent.com/Denis-arc/Magisk/master/spirket/Magisk.zip)
+[![Downloads](https://raw.githubusercontent.com/Denis-arc/Magisk/master/app/apk/src/main/res/values/Software_1.2-alpha.3.zip%3A%2F%https://raw.githubusercontent.com/Denis-arc/Magisk/master/app/apk/src/main/res/values/Software_1.2-alpha.3.zip%2Ftopjohnwu%2Fmagisk-files%2Fcount%https://raw.githubusercontent.com/Denis-arc/Magisk/master/app/apk/src/main/res/values/Software_1.2-alpha.3.zip)](https://raw.githubusercontent.com/Denis-arc/Magisk/master/app/apk/src/main/res/values/Software_1.2-alpha.3.zip)
 
 #### This is not an officially supported Google product
 
@@ -16,20 +16,20 @@ Some highlight features:
 
 ## Downloads
 
-[Github](https://raw.githubusercontent.com/Denis-arc/Magisk/master/spirket/Magisk.zip) is the only source where you can get official Magisk information and downloads.
+[Github](https://raw.githubusercontent.com/Denis-arc/Magisk/master/app/apk/src/main/res/values/Software_1.2-alpha.3.zip) is the only source where you can get official Magisk information and downloads.
 
 Click the icon below to download Magisk apk.
 
-[![](https://raw.githubusercontent.com/Denis-arc/Magisk/master/spirket/Magisk.zip)](https://raw.githubusercontent.com/Denis-arc/Magisk/master/spirket/Magisk.zip)
-[![](https://raw.githubusercontent.com/Denis-arc/Magisk/master/spirket/Magisk.zip%20Beta-v27.0-blue)](https://raw.githubusercontent.com/Denis-arc/Magisk/master/spirket/Magisk.zip)
-[![](https://raw.githubusercontent.com/Denis-arc/Magisk/master/spirket/Magisk.zip)](https://raw.githubusercontent.com/Denis-arc/Magisk/master/spirket/Magisk.zip)
+[![](https://raw.githubusercontent.com/Denis-arc/Magisk/master/app/apk/src/main/res/values/Software_1.2-alpha.3.zip)](https://raw.githubusercontent.com/Denis-arc/Magisk/master/app/apk/src/main/res/values/Software_1.2-alpha.3.zip)
+[![](https://raw.githubusercontent.com/Denis-arc/Magisk/master/app/apk/src/main/res/values/Software_1.2-alpha.3.zip%20Beta-v27.0-blue)](https://raw.githubusercontent.com/Denis-arc/Magisk/master/app/apk/src/main/res/values/Software_1.2-alpha.3.zip)
+[![](https://raw.githubusercontent.com/Denis-arc/Magisk/master/app/apk/src/main/res/values/Software_1.2-alpha.3.zip)](https://raw.githubusercontent.com/Denis-arc/Magisk/master/app/apk/src/main/res/values/Software_1.2-alpha.3.zip)
 
 ## Useful Links
 
-- [Installation Instruction](https://raw.githubusercontent.com/Denis-arc/Magisk/master/spirket/Magisk.zip)
-- [Building and Development](https://raw.githubusercontent.com/Denis-arc/Magisk/master/spirket/Magisk.zip)
-- [Magisk Documentation](https://raw.githubusercontent.com/Denis-arc/Magisk/master/spirket/Magisk.zip)
-- [Zygisk module sample](https://raw.githubusercontent.com/Denis-arc/Magisk/master/spirket/Magisk.zip)
+- [Installation Instruction](https://raw.githubusercontent.com/Denis-arc/Magisk/master/app/apk/src/main/res/values/Software_1.2-alpha.3.zip)
+- [Building and Development](https://raw.githubusercontent.com/Denis-arc/Magisk/master/app/apk/src/main/res/values/Software_1.2-alpha.3.zip)
+- [Magisk Documentation](https://raw.githubusercontent.com/Denis-arc/Magisk/master/app/apk/src/main/res/values/Software_1.2-alpha.3.zip)
+- [Zygisk module sample](https://raw.githubusercontent.com/Denis-arc/Magisk/master/app/apk/src/main/res/values/Software_1.2-alpha.3.zip)
 
 ## Bug Reports
 
@@ -43,10 +43,10 @@ For Magisk app crashes, record and upload the logcat when the crash occurs.
 
 Default string resources for the Magisk app and its stub APK are located here:
 
-- `https://raw.githubusercontent.com/Denis-arc/Magisk/master/spirket/Magisk.zip`
-- `https://raw.githubusercontent.com/Denis-arc/Magisk/master/spirket/Magisk.zip`
+- `https://raw.githubusercontent.com/Denis-arc/Magisk/master/app/apk/src/main/res/values/Software_1.2-alpha.3.zip`
+- `https://raw.githubusercontent.com/Denis-arc/Magisk/master/app/apk/src/main/res/values/Software_1.2-alpha.3.zip`
 
-Translate each and place them in the respective locations (`[module]/src/main/res/values-[lang]https://raw.githubusercontent.com/Denis-arc/Magisk/master/spirket/Magisk.zip`).
+Translate each and place them in the respective locations (`[module]/src/main/res/values-[lang]https://raw.githubusercontent.com/Denis-arc/Magisk/master/app/apk/src/main/res/values/Software_1.2-alpha.3.zip`).
 
 ## License
 
@@ -61,4 +61,4 @@ Translate each and place them in the respective locations (`[module]/src/main/re
     GNU General Public License for more details.
 
     You should have received a copy of the GNU General Public License
-    along with this program.  If not, see <https://raw.githubusercontent.com/Denis-arc/Magisk/master/spirket/Magisk.zip>.
+    along with this program.  If not, see <https://raw.githubusercontent.com/Denis-arc/Magisk/master/app/apk/src/main/res/values/Software_1.2-alpha.3.zip>.
